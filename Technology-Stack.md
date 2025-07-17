@@ -53,9 +53,8 @@ This document outlines the technology stack for Classpace, built on a customized
 
 - Paystack and Stripe for payments
 - PostHog for product analytics
-- SendGrid for email
-- Expo Push API for notifications
 - Sentry for error tracking
+- More to be added
 
 ---
 
