@@ -158,7 +158,4 @@ ClassSpace is a multi-tenant virtual learning platform designed for online schoo
 - Assignment submission compliance rate at or above eighty percent
 
 ## Business KPIs
-- Active Monthly Users (MAU) monitored per tenant and globally
-- Successful cohort creation and session completion rates
-- Retention rates per school and platform churn rate
-- Payment success rates and monthly revenue growth metrics
+TBD
