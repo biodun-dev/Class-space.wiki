@@ -70,4 +70,3 @@ This document outlines the technology stack for Classpace, built on a customized
 
 ---
 
-_Last updated: July 2025_
