@@ -1,4 +1,4 @@
-# Classpace Technology Stack 
+#Technology Stack 
 
 This document outlines the technology stack for Classpace, built on a customized fork of the SkyOffice open-source project.
 
